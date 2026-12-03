@@ -55,7 +55,7 @@ select
 	case
 		when income < 5000 then '0-5000'
 		when income < 10000 then '5000-10000'
-		when income < 15000 then '1000-15000'
+		when income < 15000 then '10000-15000'
 		when income < 20000 then '15000-20000'
 		else '20000+'
 		end as "faixa salarial",
